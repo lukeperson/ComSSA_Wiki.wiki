@@ -1,5 +1,3 @@
-
-# How to stop worrying and love applying for jobs 
 Transitioning from Uni to Industry is one of the most stressful parts of starting your career, but it's also one of the most rewarding and exciting times :) Applying for jobs is tricky at first, but the good news is that it's a skill that can be learned and perfected with a bit of practice. 
 
 This guide is by no means comprehensive, but my hope if that you'll find one or two useful pieces of information that help you on your way to a great career!
