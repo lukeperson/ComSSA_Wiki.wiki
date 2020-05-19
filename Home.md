@@ -8,4 +8,5 @@ This wiki was built to help computing students socially academically and career 
 * Mature age student
 * ComSSA President 2018
 * UniPass coordinator 
-* DAA Tutor
+* ISE, UCP, DAA Tutor
+* Software Engineering Major
