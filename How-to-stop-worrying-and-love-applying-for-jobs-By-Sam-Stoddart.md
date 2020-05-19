@@ -2,6 +2,7 @@ Transitioning from Uni to Industry is one of the most stressful parts of startin
 
 This guide is by no means comprehensive, but my hope if that you'll find one or two useful pieces of information that help you on your way to a great career!
 
+**Placeholder image**
 ![Sam](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Images/uhbb53xloyo01.jpg)
 
 # Where did I come from?
