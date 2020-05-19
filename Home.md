@@ -6,8 +6,8 @@ This wiki was built to help computing students socially, academically and career
 ### Sam Stoddart
 [How to stop worrying and love applying for jobs](https://github.com/lukeperson/ComSSA_Wiki/wiki/How-to-stop-worrying-and-love-applying-for-jobs-By-Sam-Stoddart)
 * Graduated 2018 
-* Mature age student
+* Software Engineering Major
 * ComSSA President 2018
 * OOPD UniPass coordinator 
 * ISE, UCP, DAA Tutor
-* Software Engineering Major
+* Mature age student
