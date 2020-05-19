@@ -4,7 +4,7 @@ This wiki was built to help computing students socially academically and career 
 
 ## Contributors
 ### Sam Stoddart
-[How-to-stop-worrying-and-love-applying-for-jobs-By](https://github.com/lukeperson/ComSSA_Wiki/wiki/How-to-stop-worrying-and-love-applying-for-jobs-By-Sam-Stoddart)
+[How to stop worrying and love applying for jobs](https://github.com/lukeperson/ComSSA_Wiki/wiki/How-to-stop-worrying-and-love-applying-for-jobs-By-Sam-Stoddart)
 * Mature age student
 * ComSSA President 2018
 * UniPass coordinator 
