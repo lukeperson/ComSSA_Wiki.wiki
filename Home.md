@@ -6,7 +6,7 @@ This wiki was built to help computing students socially, academically and career
 
 ![Sam](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Images/Sam_Stoddart/99280852_2688017741474762_7509542290315018240_n.png)
 ### Sam Stoddart
-[How to stop worrying and love applying for jobs](https://github.com/lukeperson/ComSSA_Wiki/wiki/How-to-stop-worrying-and-love-applying-for-jobs-By-Sam-Stoddart)
+[How to stop worrying and love applying for jobs](https://github.com/lukeperson/ComSSA_Wiki/wiki/How-to-stop-worrying-and-love-applying-for-jobs)
 
 * Graduated 2018 
 * Software Engineering Major
