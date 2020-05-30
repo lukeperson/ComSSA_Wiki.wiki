@@ -4,7 +4,7 @@ I graduated in 2019 with a Bachelor of Science (Comp Sci), majoring in Cyber Sec
 Once I switched degrees to computer science, I immediately tried to get involved with the community at Curtin. I became a tutor, I worked with ComSSA as a committee member, and I spent a lot of time hanging out in the labs, making friends, studying and talking shit with all the awesome people that hang out there. 
 After graduating, I took a role as a Cyber Integration Engineer, working for Leidos in Canberra. 
 
-![Christian](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Collaborators/Christian_Brunette/images/main_photo.jpg)
+![Christian](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Images/Christian_Brunette/main_photo.jpg)
 
 ## Beating Uni
 ### Go to tutorials.
