@@ -14,3 +14,15 @@ This wiki was built to help computing students socially, academically and career
 * OOPD UniPass coordinator 
 * ISE, UCP, DAA Tutor
 * Mature age student
+
+![Christian](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Collaborators/Christian_Brunette/images/small.png)
+### Christian Brunette
+[ComSSA blog thing](https://github.com/lukeperson/ComSSA_Wiki/wiki/ComSSA-blog-thing)
+
+* Graduated 2019
+* Cyber Security Major
+* ComSSA OCM 2018
+* UCP God  
+* Spent 2 years in Mechatronic engineering
+
+
