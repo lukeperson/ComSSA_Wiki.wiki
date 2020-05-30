@@ -4,7 +4,7 @@ This wiki was built to help computing students socially, academically and career
 
 ## Contributors
 
-![Sam](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Collaborators/Sam_Stoddart/images/99280852_2688017741474762_7509542290315018240_n.png)
+![Sam](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Images/Sam_Stoddart/99280852_2688017741474762_7509542290315018240_n.png)
 ### Sam Stoddart
 [How to stop worrying and love applying for jobs](https://github.com/lukeperson/ComSSA_Wiki/wiki/How-to-stop-worrying-and-love-applying-for-jobs)
 
@@ -15,7 +15,7 @@ This wiki was built to help computing students socially, academically and career
 * ISE, UCP, DAA Tutor
 * Mature age student
 
-![Christian](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Collaborators/Christian_Brunette/images/small.png)
+![Christian](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Images/Christian_Brunette/small.png)
 ### Christian Brunette
 [ComSSA blog thing](https://github.com/lukeperson/ComSSA_Wiki/wiki/ComSSA-blog-thing)
 
