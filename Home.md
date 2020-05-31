@@ -17,7 +17,7 @@ This wiki was built to help computing students socially, academically and career
 
 ![Christian](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Images/Christian_Brunette/small.png)
 ### Christian Brunette
-[ComSSA blog thing](https://github.com/lukeperson/ComSSA_Wiki/wiki/ComSSA-blog-thing)
+[Common sense tips and a bit more](https://github.com/lukeperson/ComSSA_Wiki/wiki/Common-sense-tips-and-a-bit-more)
 
 * Graduated 2019
 * Cyber Security Major
