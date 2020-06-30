@@ -27,7 +27,8 @@ This wiki was built to help computing students socially, academically and career
 
 ![Brad](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Images/Brad_Ezard/140x140.jpg)
 ### Brad Ezard
-[broken link](https://google.com)
+[One year to better career prospects: How honours can get you a job
+](https://github.com/lukeperson/ComSSA_Wiki/wiki/One-year-to-better-career-prospects:-How-honours-can-get-you-a-job)
 
 * Completing PhD in computer vision part time
 * Completed honours at Curtin 
