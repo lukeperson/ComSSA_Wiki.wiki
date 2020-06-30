@@ -25,4 +25,5 @@ This wiki was built to help computing students socially, academically and career
 * UCP God  
 * Spent 2 years in Mechatronic engineering
 
+![Brad](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Images/Brad_Ezard/140x140.jpg)
 
