@@ -34,3 +34,12 @@ This wiki was built to help computing students socially, academically and career
 * Completed honours at Curtin 
 * Software Engineering major
 
+### Jordan Chou
+
+* Graduated 2017
+* ComSSA President 2017
+* Working in Sydney
+* OOPD tutor
+* Co-founder of the Curtin Coderdojo
+
+
