@@ -31,6 +31,7 @@ This wiki was built to help computing students socially, academically and career
 ](https://github.com/lukeperson/ComSSA_Wiki/wiki/One-year-to-better-career-prospects:-How-honours-can-get-you-a-job)
 
 * Completing PhD in computer vision part time
+* Working as a software engineer on machine learning projects
 * Completed honours at Curtin 
 * Software Engineering major
 
