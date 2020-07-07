@@ -1,4 +1,7 @@
 # About me
+
+![Brad](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Images/Brad_Ezard/fullsize.jpg)
+
 I've been at Curtin on-and-off for the last 7 years, and as you might expect from that statement I haven't exactly followed the "normal" student progression.
 I started at Curtin in 2013 working towards a Bachelor of Science (Science) - Computing Major, Software Engineering Stream (current equivalent Bachelor of Computing (Software Engineering)) and graduated mid-2016.
 In 2018 I returned to do honours under Prof. Ling Li and A/Prof. Wanquan Liu, graduating in April 2019, and I am currently enrolled part-time in my PhD under Dr. Senjian An, A/Prof. Wanquan Liu, and Prof. Ling Li.
