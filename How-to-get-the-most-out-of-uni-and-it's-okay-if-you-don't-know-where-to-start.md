@@ -1,5 +1,7 @@
 # About me 
 
+![Jordan](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Images/Jordan_Chou/unnamed.jpg)
+
 Hey everyone, I'm Jordan. I'm a Computer Science graduate from Curtin and currently work as a software engineer in Sydney. During my time at Curtin I held many roles including being a tutor, President of ComSSA, and being involved with various activities of CoderDojo WA.
 
 
