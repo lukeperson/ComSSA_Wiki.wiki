@@ -35,7 +35,10 @@ This wiki was built to help computing students socially, academically and career
 * Completed honours at Curtin 
 * Software Engineering major
 
+![Brad](https://github.com/lukeperson/ComSSA_Wiki/blob/master/Images/Jordan_Chou/140x140.jpg)
 ### Jordan Chou
+[How to get the most out of uni and it's okay if you don't know where to start
+](https://github.com/lukeperson/ComSSA_Wiki/wiki/How-to-get-the-most-out-of-uni-and-it's-okay-if-you-don't-know-where-to-start)
 
 * Graduated 2017
 * ComSSA President 2017
